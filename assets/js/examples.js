@@ -30,8 +30,15 @@
       });
     });
   });
-  const allAudio = Array.from(document.querySelectorAll('audio'));
-  allAudio.forEach((player) => player.addEventListener('play', () => {
-    allAudio.forEach((other) => { if (other !== player) other.pause(); });
-  }));
+  // Media play events do not bubble. Capture both the start request and
+  // the point playback actually begins (including native media controls).
+  const pauseOtherExamples = (event) => {
+    const player = event.target;
+    if (!(player instanceof HTMLAudioElement) || player.paused) return;
+    document.querySelectorAll('audio').forEach((other) => {
+      if (other !== player && !other.paused) other.pause();
+    });
+  };
+  document.addEventListener('play', pauseOtherExamples, true);
+  document.addEventListener('playing', pauseOtherExamples, true);
 })();
