@@ -3,86 +3,180 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Telharmonium Labs, Inc.</title>
-  <link rel="stylesheet" href="assets/css/published-home.css?v=20261124a">
-  <!-- Google Tag Manager -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-NQ4HNL7V');</script>
-  <!-- End Google Tag Manager -->
+  <meta name="description" content="Telharmonium Composer is an expert system for developing musical ideas and shaping how they are performed, from editable scores to live, responsive music.">
+  <meta name="theme-color" content="#1B2A3C">
+  <title>Telharmonium Composer | An expert system for musical composition</title>
+  <link rel="stylesheet" href="assets/css/product-home.css">
+  <link rel="stylesheet" href="assets/css/composition-model.css">
+  <script src="assets/js/composition-model.js" defer></script>
 </head>
 <body>
-  <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NQ4HNL7V"
-  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
-  <main class="viewport-center">
-    <img class="logo-combined" src="assets/img/logo-combined.png?v=20260330b" alt="Telharmonium Labs logo">
-    <h1 class="brand">Telharmonium Labs, Inc.</h1>
-    <div class="tagline">~ Tuning the World ~</div>
-    <section class="main-text-box" aria-label="Main page content">
-      <h2 class="main-text-box-title">The future of music sounds strangely familiar</h2>
-      <p>
-        Some things deserve a second chance. When Thaddeus Cahill developed the Telharmonium in
-        1897, not only did he create one of the first synthesizers, but he also envisioned a new
-        form of listening and music distribution. Live performances of the Telharmonium were
-        broadcast on the nascent telephone network of New York City, as he thought music could be
-        used to soothe the nervous people of the gilded age. Mr. Cahill was ahead of his time and
-        technology, but today, the market is ready for a change.
-      </p>
-      <p>
-        The original Telharmonium was said to be able to produce any tone and timbre. Listeners of
-        today crave new sounds as well as familiar ones, and recognizing this, we are able to make
-        a Telharmonium for the future. While there can be no future without a past or present, we
-        must go beyond surface-level appropriations and extractive modes of production to create -
-        or recreate - musical forms that are not just rearranged semblances of yesteryear's songs.
-      </p>
-      <p>
-        Telharmonium Labs' input- and output-agnostic musical world model does not reduce human
-        agency, but augments it with centuries of musical theories and techniques. Our first
-        product is a neuro-symbolic music engine that delivers expressive and explainable scores in
-        any definable musical form, without relying on opaque, corpus-trained audio models. Music
-        becomes an enacted temporal narrative and an emergent system state.
-      </p>
-      <p>
-        Designed for long-form continuity rather than short-loop utility, the Telharmonium Composer
-        produces auditable musical decisions under specified constraints, enabling coherent form with
-        controlled variation. The deterministic operation of the engine enables reproducible
-        musical outcomes that support review, iteration, and approvals in professional workflows.
-      </p>
-      <p>
-        The Telharmonium Composer allows for the creation of structural and semantic audio
-        behaviours and responsive scores for installations, interactive experiences, and commercial
-        spaces. Telharmonium is built for composers and teams who need music that sustains
-        attention and behaves consistently across linear and non-linear media.
-      </p>
-      <figure class="main-copy-image">
-        <img src="assets/img/logo-combined%202.PNG?v=20260330b" alt="Telharmonium emblem on dark field">
-        <figcaption class="main-copy-image-link">
-          <a href="examples.html">EXAMPLES</a>
-        </figcaption>
-      </figure>
-      <div class="main-text-box-tail" aria-label="Technical overview">
-      <p>
-        Telharmonium Composer is currently in closed alpha and will also be available as an API for
-        deployable real-time music generation. MIDI GM2 and MTS enabled.<br>
-        MIDI 2.0 features,
-        including MIDI-CI and MPE support, are under development.
-      </p>
-      <p class="support-credit">
-        <strong>Supported by Creative BC, the Province of British Columbia and the City of Vancouver</strong>
-      </p>
-      <figure class="support-banner" aria-label="Creative BC endorsement banner">
-        <img src="assets/img/creativebc-bcid-h-rgb.png?v=20260330b" alt="Creative BC and British Columbia endorsement banner">
-      </figure>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head wrap">
+    <a href="index.html" class="logo"><img src="assets/img/logo-combined.png?v=20260330b" alt="Telharmonium Labs home"></a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Product</a>
+      <a href="examples.html">Examples</a>
+      <a href="about.html">About</a>
+      <a href="mailto:hello@telharmonium.ca">Contact</a>
+    </nav>
+  </header>
+  <main id="main" class="site-panel">
+    <section class="hero wrap" aria-labelledby="title">
+      <h1 id="title">Telharmonium Composer</h1>
+      <p class="intro"><em>An expert system for musical composition</em></p>
+      <p class="intro hero-lead">The world doesn’t need another music generator. It needs a musical world model: a way to reason about what music a situation calls for and how to compose it.</p>
+      <p class="intro">Telharmonium Composer enables composition of original works grounded in musical traditions and music theory - not other people’s recordings. By selecting musical features ranging from large-scale structural rules to musical atoms like expressions, composers can decide what gives a piece its identity, what returns, and what changes. The result is an editable and auditable score for deployment and performance alike.</p>
+      <a class="text-link hero-examples" href="examples.html">Listening examples</a>
+    </section>
+
+    <section class="wrap vision" aria-label="The compositional vision">
+      <p class="intro">A score can be performed as written or opened to improvisation without losing its character. Telharmonium Composer is designed around this possibility of changing relationships, between musical elements, performers and intentions. The composer defines what holds the piece together and what can respond to a performer, a scene change, or a signal from the venue. Each performance can reveal a different path through the same composition.</p>
+    </section>
+
+    <section class="wrap product diagram-section" aria-labelledby="work-title">
+      <div class="thc-model" data-thc-model>
+        <h2 id="work-title">How Telharmonium Composer works</h2>
+        <p class="thc-question">Finding a musical solution</p>
+        <p class="thc-hint" data-thc-hint hidden>Select a part of the diagram to explore its role.</p>
+        <div class="thc-map" data-thc-map hidden role="group" aria-label="Telharmonium Composer compositional relationships">
+            <svg class="thc-connectors" viewBox="0 0 600 456" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+              <defs>
+                <marker data-thc-marker="td" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" viewBox="0 0 7 7" refX="7" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="var(--thc-teal)"/></marker>
+                <marker data-thc-marker="bu" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" viewBox="0 0 7 7" refX="7" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="var(--thc-sage)"/></marker>
+              </defs>
+              <ellipse cx="300" cy="228" rx="270" ry="145" fill="none" stroke="var(--thc-grey-sage)" stroke-width="0.8" stroke-dasharray="3 7" opacity=".45"/>
+              <path data-thc-arrow="td" d="M389 64 C501 64 592 102 592 148 L592 308 C592 354 501 392 389 392" fill="none" stroke="var(--thc-teal)" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+              <path data-thc-arrow="bu" d="M211 392 C99 392 8 354 8 308 L8 148 C8 102 99 64 211 64" fill="none" stroke="var(--thc-sage)" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+              <path class="thc-trace" data-thc-trace="td" vector-effect="non-scaling-stroke"/>
+              <path class="thc-trace" data-thc-trace="bu" vector-effect="non-scaling-stroke"/>
+              <g stroke="var(--thc-grey-sage)" stroke-dasharray="3 5" stroke-width="1.2" fill="none" opacity=".75">
+                <path d="M300 88 V104"/>
+                <path d="M300 152 V228 M200 174 L300 228 M200 282 L300 228 M400 174 L300 228 M400 282 L300 228 M300 228 V304 M300 352 V368"/>
+              </g>
+            </svg>
+          <button type="button" class="thc-direction top-down thc-select" data-thc-node="top-down" aria-label="Telharmonium Composer: Top-down" aria-pressed="false"><strong>Top-down</strong><span aria-hidden="true">Conception to detail</span></button>
+          <button type="button" class="thc-direction bottom-up thc-select" data-thc-node="bottom-up" aria-label="Telharmonium Composer: Bottom-up" aria-pressed="false"><strong>Bottom-up</strong><span aria-hidden="true">Discovery and reinterpretation</span></button>
+            <button type="button" class="thc-node support" data-thc-node="purpose"
+              style="--x:35.166667%;--y:8.771930%;--w:29.666667%;--h:10.526316%" aria-label="Telharmonium Composer: Purpose and context"
+              aria-pressed="false">
+              <span class="thc-node-name">Purpose and context</span>
+              <span class="thc-node-sub" aria-hidden="true">What the music is for</span>
+            </button>
+            <button type="button" class="thc-node" data-thc-node="intention"
+              style="--x:35.166667%;--y:22.807018%;--w:29.666667%;--h:10.526316%" aria-label="Telharmonium Composer: Compositional intention"
+              aria-pressed="false">
+              <span class="thc-node-name">Compositional intention</span>
+              <span class="thc-node-sub" aria-hidden="true">Musical direction</span>
+            </button>
+            <button type="button" class="thc-node" data-thc-node="knowledge"
+              style="--x:3.666667%;--y:32.894737%;--w:29.666667%;--h:10.526316%" aria-label="Telharmonium Composer: Musical knowledge"
+              aria-pressed="false">
+              <span class="thc-node-name">Musical knowledge</span>
+              <span class="thc-node-sub" aria-hidden="true">Concepts, methods and approaches</span>
+            </button>
+            <button type="button" class="thc-node idea" data-thc-node="idea"
+              aria-label="Telharmonium Composer: Musical idea"
+              aria-pressed="true">
+              <span class="thc-node-name">Musical idea</span>
+              <span class="thc-node-sub" aria-hidden="true">Evolves through composition</span>
+            </button>
+            <button type="button" class="thc-node" data-thc-node="gestalt"
+              style="--x:66.666667%;--y:32.894737%;--w:29.666667%;--h:10.526316%" aria-label="Telharmonium Composer: Gestalt and form"
+              aria-pressed="false">
+              <span class="thc-node-name">Gestalt and form</span>
+              <span class="thc-node-sub" aria-hidden="true">Overall musical conception</span>
+            </button>
+            <button type="button" class="thc-node" data-thc-node="memory"
+              style="--x:3.666667%;--y:56.578947%;--w:29.666667%;--h:10.526316%" aria-label="Telharmonium Composer: Musical memory"
+              aria-pressed="false">
+              <span class="thc-node-name">Musical memory</span>
+              <span class="thc-node-sub" aria-hidden="true">Recall and expectation</span>
+            </button>
+            <button type="button" class="thc-node" data-thc-node="technical"
+              style="--x:66.666667%;--y:56.578947%;--w:29.666667%;--h:10.526316%" aria-label="Telharmonium Composer: Technical formulation"
+              aria-pressed="false">
+              <span class="thc-node-name">Technical formulation</span>
+              <span class="thc-node-sub" aria-hidden="true">Compositional decisions</span>
+            </button>
+            <button type="button" class="thc-node thc-south" data-thc-node="performance"
+              aria-label="Telharmonium Composer: Performance and listening" aria-pressed="false">
+              <span class="thc-node-name">Performance and listening</span>
+              <span class="thc-node-sub" aria-hidden="true">Perceptual feedback</span>
+            </button>
+            <button type="button" class="thc-node thc-south" data-thc-node="score"
+              aria-label="Telharmonium Composer: Score and realization" aria-pressed="false">
+              <span class="thc-node-name">Score and realization</span>
+              <span class="thc-node-sub" aria-hidden="true">The work and how it can be performed</span>
+            </button>
+        </div>
+        <div class="thc-lenses" data-thc-lenses hidden>
+          <p class="thc-lenses-label">Two spaces at every level of composition</p>
+          <div class="thc-spaces" role="group" aria-label="Two perspectives on the compositional process">
+            <button type="button" class="thc-select thc-space" data-thc-node="problem-space" aria-label="Telharmonium Composer: Problem Space" aria-pressed="false"><strong>Problem Space</strong><span aria-hidden="true">What are the requirements? Which open questions remain?</span></button>
+            <span class="thc-spaces-arrow" aria-hidden="true">↔</span>
+            <button type="button" class="thc-select thc-space" data-thc-node="opportunity-space" aria-label="Telharmonium Composer: Opportunity Space" aria-pressed="false"><strong>Opportunity Space</strong><span aria-hidden="true">What possibilities arise from these choices?</span></button>
+          </div>
+          <button type="button" class="thc-select thc-world" data-thc-node="world-model" aria-label="Telharmonium Composer: Musical World Model" aria-pressed="false"><strong>Musical World Model</strong><span aria-hidden="true">Musical relationships in context</span></button>
+        </div>
+        <div class="thc-detail" data-thc-detail hidden role="region" aria-label="Telharmonium Composer selected concept" aria-live="polite" aria-atomic="true">
+          <div class="thc-detail-current">
+            <h3 data-thc-name>Musical idea</h3>
+            <p data-thc-description>The evolving musical conception of a work. An idea can arise through exploration, formal decisions or listening at any point in the process. It is not a required starting point.</p>
+          </div>
+        </div>
+        <p class="thc-caption">This conceptual model, inspired by Nils L. Wallin’s account of the creative process in <a href="https://natlib.govt.nz/records/22034493"><cite>Biomusicology</cite> (1991)</a>, shows how musical ideas, form, memory, performance and listening inform one another.</p>
+        <dl class="thc-fallback" data-thc-fallback>
+              <dt>Top-down</dt><dd>An intention, a constraint or a sense of the larger form guides local choices. A planned late arrival, for instance, can lead the composer to leave an earlier phrase unresolved.</dd>
+              <dt>Bottom-up</dt><dd>Something discovered in the material or heard in performance can change how the larger piece is conceived. A small figure might become the idea that holds a section together, or suggest a different place for that arrival.</dd>
+              <dt>Purpose and context</dt><dd>What the music is for and the circumstances in which it will be experienced. Purpose can establish requirements without prescribing a particular compositional intention.</dd>
+              <dt>Compositional intention</dt><dd>What the composer seeks to accomplish musically. An intention can guide formal and technical decisions or emerge through discoveries made during composition. It can change as the work develops.</dd>
+              <dt>Musical knowledge</dt><dd>Musical theory, historical practice and living traditions offer concepts, techniques, methods and approaches. They can help develop the material already at hand or suggest what to introduce next.</dd>
+              <dt>Musical idea</dt><dd>The evolving musical conception of a work. An idea can arise through exploration, formal decisions or listening at any point in the process. It is not a required starting point.</dd>
+              <dt>Gestalt and form</dt><dd>The conception of the work as a musical whole, including its proportions, continuity, contrasts and perceived organisation. Local developments can change this conception, and formal requirements can guide local decisions.</dd>
+              <dt>Musical memory</dt><dd>What has already been heard or established in the music shapes how a return is recognised and what is expected next. Memory connects recurrence, transformation and foreshadowing across passages.</dd>
+              <dt>Technical formulation</dt><dd>The compositional decisions through which musical relationships are established and developed, including harmony, counterpoint, rhythm, instrumentation and expression. Technical and phrase-level constraints may be an entry point before a musical idea or intention has been established.</dd>
+              <dt>Performance and listening</dt><dd>What becomes apparent when the work is heard or performed can change its material, form or intention. Listening can include machine listening, and performance can involve software agents that act and respond to one another. Both can inform further composition.</dd>
+              <dt>Score and realization</dt><dd>The score is the result of the compositional process: an editable, symbolic work that can be performed as written or realized in different ways. A realization can also reveal something worth revising.</dd>
+              <dt>Problem Space</dt><dd>What are the constraints? What remains undecided? The purpose, setting and available performers can set requirements before an idea emerges. For example, the music might need to reach a cadence at a scene change, while the melody and instrumentation leading up to it are still open.</dd>
+              <dt>Opportunity Space</dt><dd>What possibilities arise from these choices? Existing musical knowledge and the work’s developing material suggest viable relationships, alternatives and developments. Listening can reveal a possibility that changes what needs to be held fixed or left open. This is a way to focus on musical possibilities worth trying, without prescribing where to start.</dd>
+              <dt>Musical World Model</dt><dd>The model relates musical knowledge to the material at hand, the setting and how the music is heard and felt. It helps reason about what can change while retaining the music’s identity.</dd>
+        </dl>
       </div>
     </section>
-    <p class="signup">
-      <a href="mailto:hello@telharmonium.ca">Signals: hello@telharmonium.ca</a>
-    </p>
-  </main>
 
+    <section class="wrap product" aria-labelledby="score-title">
+      <h2 id="score-title">From score to performance</h2>
+      <p>Telharmonium Composer generates original music and specifies how it can be performed. Musical expression is part of the score: voices can have their own phrasing, timing, dynamics and articulation, and the composer can decide what may change in a live performance. Composers can experiment with approaches and techniques. The deterministic nature of the software is transparent as to its decisions and produces byte-identical symbolic scores given the same settings, without surprises<sup><a href="#surprise-note" aria-label="Note on musical surprise">*</a></sup></p>
+      <p class="small surprise-note" id="surprise-note">* Surprise is also deterministic, being a configurable dimension of the musical world model.</p>
+      <div class="pair">
+        <article class="sample">
+          <h3>Telharmonium Composer</h3>
+          <ul class="feature-list">
+            <li><strong>Compose and revise.</strong> Develop musical ideas into editable scores.</li>
+            <li><strong>Perform and respond in real time.</strong> Play the score through software or hardware instruments. Performer controls, sensor data or signals from other systems can influence expression and musical development as the work unfolds.</li>
+            <li><strong>Export multitrack MIDI.</strong> Continue the work in a DAW or a live setup.</li>
+          </ul>
+        </article>
+        <article class="sample">
+          <h3>Telharmonium Runtime</h3>
+          <ul class="feature-list">
+            <li><strong>Connect a performance system.</strong> Use an API or embed it in an installation or application.</li>
+            <li><strong>Respond as the music plays.</strong> Receive OSC control signals and send MIDI or OSC to instruments, effects or other systems.</li>
+            <li><strong>Work with semantic data.</strong> A scene description can inform the music, and structured musical decisions can become prompts for a language model.</li>
+          </ul>
+        </article>
+      </div>
+      <p class="small">The same musical model can work with different inputs and outputs, whether the process is authored by manually placing and editing musical features on a timeline, driven by live signals or called programmatically. MIDI 2.0 features, including MIDI-CI, are in development, alongside MPE support.</p>
+    </section>
+    <section class="wrap project-inquiries" aria-labelledby="inquiries-title">
+      <h2 id="inquiries-title">Inquiries</h2>
+      <p>Telharmonium Labs takes on interactive scoring projects for installations and live productions. A project can begin with a single scene, space or interaction.</p>
+      <a class="text-link" href="mailto:hello@telharmonium.ca">hello@telharmonium.ca</a>
+    </section>
+  </main>
+  <footer class="site-foot wrap">
+    <p>Telharmonium Labs, Inc. · <a href="https://it.linkedin.com/company/telharmonium-labs" aria-label="Telharmonium Labs on LinkedIn">LinkedIn</a></p>
+  </footer>
 </body>
 </html>
