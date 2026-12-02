@@ -52,7 +52,7 @@
   },
   "opportunity-space": {
     "name": "Opportunity Space",
-    "description": "What possibilities arise from these choices? Existing musical knowledge and the work’s developing material suggest viable relationships, alternatives and developments. Listening can reveal a possibility that changes what needs to be held fixed or left open. This is a way to focus on musical possibilities worth trying, without prescribing where to start."
+    "description": "Existing musical knowledge and the work’s developing material displays viable relationships, alternatives and developments. Listening can reveal a possibility that changes what needs to be held fixed or left open. This is a way to focus on musical possibilities worth trying, without prescribing where to start."
   },
   "world-model": {
     "name": "Musical World Model",
