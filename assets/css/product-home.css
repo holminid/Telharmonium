@@ -40,3 +40,9 @@ p{max-width:69ch;margin:1rem 0}
 .article h1{font-size:clamp(2.2rem,5vw,4rem)}
 .article section{margin-top:2rem}
 @media(max-width:39rem){.pair{grid-template-columns:1fr}.logo{width:min(11.25rem,75%)}.wrap{width:calc(100% - 2rem)}.site-panel{width:calc(100% - 1rem)}}
+
+.about-credits .support-credit{margin:1.5rem 0 0;font-style:normal;color:var(--white);font-size:clamp(.72rem,1.2vw,.82rem);line-height:1.35}
+.about-credits .support-credit strong{font-weight:700}
+.about-credits .support-banner{margin:.95rem 0 0}
+.about-credits .support-banner img{display:block;width:min(100%,520px);height:auto;margin:0 auto}
+@media(max-width:1024px){.about-credits .support-banner img{width:min(100%,460px)}}
