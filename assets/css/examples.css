@@ -1,7 +1,7 @@
-.examples-page{padding:clamp(.85rem,4vw,2.4rem);--example-slate:#405159;--example-focus:#30D9D8}
-.examples-intro h1{font-size:clamp(2.1rem,5vw,3.8rem);max-width:none;margin-bottom:.75rem}
-.examples-intro p{font-size:clamp(.96rem,1.5vw,1.08rem);margin:.65rem 0}
-.examples-intro .examples-ingress{font-size:clamp(1.05rem,2vw,1.25rem);font-style:italic}
+.examples-page{--example-slate:#405159;--example-focus:#30D9D8}
+.examples-intro h1{margin-bottom:.75rem}
+.examples-intro p{margin:.65rem 0}
+.examples-intro .examples-ingress{font-style:italic}
 .examples-section-heading{display:flex;justify-content:space-between;align-items:baseline;gap:.45rem 1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin:1.6rem 0 .85rem;padding-top:.85rem}
 .examples-section-heading h2,.examples-section-heading p,.examples-note h2{margin:0;font:700 .77rem/1.4 Arial,sans-serif;letter-spacing:.08em}
 .examples-section-heading p{color:var(--muted);font-weight:400;letter-spacing:normal}
@@ -10,7 +10,7 @@
 .example-card-head{margin-bottom:.55rem}
 .example-family,.example-audio-label{display:block;color:var(--white);font:700 .69rem/1.35 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
 .example-title{font-size:clamp(1.25rem,2.5vw,1.65rem);font-weight:600;line-height:1.14;margin:0 0 .55rem}
-.example-description{margin:0 0 .85rem;font-size:.96rem;line-height:1.52;color:var(--white)}
+.example-description{margin:0 0 .85rem;line-height:1.55;color:var(--white)}
 .example-audio-wrap{margin-top:auto}
 .example-audio-label{margin-bottom:.48rem}
 .example-card audio{display:block;width:100%;height:44px;color-scheme:light}
