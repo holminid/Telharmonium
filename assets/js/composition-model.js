@@ -48,7 +48,7 @@
   },
   "problem-space": {
     "name": "Problem Space",
-    "description": "What are the constraints? What remains undecided? The purpose, setting and available performers can set requirements before an idea emerges. For example, the music might need to reach a cadence at a scene change, while the melody and instrumentation leading up to it are still open."
+    "description": "What are the constraints of the brief? The purpose, setting and available performers can set requirements before an idea emerges. For example, the music might need to reach a cadence at a scene change, while the melody and instrumentation leading up to it are still open."
   },
   "opportunity-space": {
     "name": "Opportunity Space",
