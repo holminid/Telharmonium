@@ -1,5 +1,11 @@
 /* Tabbed record selections and exclusive audio playback. */
 (() => {
+  const countLabel = document.getElementById('examples-recording-count');
+  if (countLabel) {
+    const count = document.querySelectorAll('.examples-grid .example-card audio').length;
+    countLabel.textContent = `${count} ${count === 1 ? 'recording' : 'recordings'}`;
+  }
+
   const cards = document.querySelectorAll('.example-card--tabbed');
   cards.forEach((card) => {
     const tabs = Array.from(card.querySelectorAll('[role="tab"]'));
