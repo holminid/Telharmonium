@@ -20,7 +20,7 @@
 .thc-model p { line-height: 1.55; margin: .55rem 0; }
 .thc-question { font-style: italic; }
 .thc-hint, .thc-caption { font-size: .9rem; color: var(--muted); }
-.thc-model .thc-hint { max-width: none; text-align: center; font-style: italic; }
+.thc-model .thc-hint { max-width: none; text-align: left; font-style: italic; }
 .thc-map {
   position: relative;
   width: 100%;
