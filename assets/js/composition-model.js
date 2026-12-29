@@ -39,7 +39,7 @@
     "description": "What becomes apparent when the work is heard or performed can change its material, form or intention. Listening can include machine listening, and performance can involve software agents that act and respond to one another. Both can inform further composition."
   },
   "score": {
-    "name": "Score and realization",
+    "name": "Score and realization - The emerging Musical Solution Space",
     "description": "The score is the result of the compositional process: an editable, symbolic work that can be performed as written or realized in different ways. A realization can also reveal something worth revising."
   },
   "memory": {
@@ -66,7 +66,8 @@
     const title = root.querySelector('[data-thc-name]');
     const description = root.querySelector('[data-thc-description]');
     const map = root.querySelector('[data-thc-map]');
-    const hint = root.querySelector('[data-thc-hint]');
+    const hint = root.querySelector('[data-thc-hint]') ||
+      (root.previousElementSibling?.matches('[data-thc-hint]') ? root.previousElementSibling : null);
     const fallback = root.querySelector('[data-thc-fallback]');
     const lenses = root.querySelector('[data-thc-lenses]');
     if (!panel || !title || !description || !map || !hint || !fallback || !lenses) return;
