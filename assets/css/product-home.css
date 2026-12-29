@@ -26,8 +26,9 @@ p{max-width:69ch;margin:1rem 0}
 .hero .hero-lead{font-weight:600}
 .hero-examples{color:#C1D9C2;color:color-mix(in srgb,#498483 58%,var(--white))}
 .hero-examples:active{color:#CCC71C}
-.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem 1.1rem;margin-top:.85rem}
-.hero-cta{padding:.55rem .95rem;border:1px solid var(--yellow);border-radius:5px;background:var(--yellow);color:var(--indigo);text-decoration:none}
+.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem 1.1rem;margin:1.15rem 0 .45rem}
+.hero-actions .hero-cta{min-height:40px;padding:.4rem .8rem;border:1px solid var(--yellow);border-radius:5px;background:var(--yellow);color:var(--indigo);text-decoration:none}
+@media(max-width:39rem){.hero-actions .hero-cta{min-height:44px}}
 .hero-cta:hover{text-decoration:underline}
 .comparison,.product{padding-block:clamp(1.25rem,3.8vw,2.4rem);border-top:1px solid var(--line)}
 .diagram-section{padding-block:1.15rem 1.4rem}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.4rem 0}
@@ -36,6 +37,8 @@ p{max-width:69ch;margin:1rem 0}
 .feature-list{padding-left:1.1rem;margin:.75rem 0 0}.feature-list li+li{margin-top:.65rem}.feature-list li::marker{color:#C1D9C2}
 .sample audio{width:100%;display:block;margin:.85rem 0 .25rem}
 .text-link{display:inline-flex;align-items:center;min-height:44px;font:600 .9rem/1.4 Arial,sans-serif}
+.product[aria-labelledby="score-title"]{padding-bottom:1.45rem}
+.product[aria-labelledby="score-title"]>p:last-child{margin-bottom:.55rem}
 .project-inquiries{border-top:1px solid var(--line);padding-block:1.2rem 1.4rem}.project-inquiries h2{font-size:clamp(1.25rem,3vw,1.65rem)}.project-inquiries p{margin:.5rem 0 .1rem}.project-inquiries a{color:#C1D9C2;color:color-mix(in srgb,#498483 58%,var(--white));overflow-wrap:anywhere}
 .small,.site-foot{font-size:.93rem;color:var(--muted)}
 .site-foot{padding-block:.6rem 1.6rem;color:var(--indigo);text-align:center}.site-foot p{max-width:none;margin:.5rem 0}.site-foot a{color:inherit}
