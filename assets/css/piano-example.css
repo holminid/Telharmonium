@@ -1,0 +1,3 @@
+.piano-example-card video{display:block;width:100%;height:auto;aspect-ratio:4/3;background:#132131;border:1px solid var(--line);border-radius:4px;object-fit:contain;max-width:260px;max-height:195px;margin-inline:auto}
+.piano-example-card video:fullscreen,.piano-example-card video:-webkit-full-screen{width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;border:0;border-radius:0}
+.piano-example-card .piano-watch{margin-top:auto;padding-top:.7rem}
