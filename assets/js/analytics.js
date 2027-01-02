@@ -22,7 +22,14 @@
     'inquiry-open': 'Discuss a project',
     'inquiry-email': 'Project inquiry email',
     'contact-email': 'Contact email',
+    'demo-open': 'Interactive demo opened',
   };
+  const DEMO_TITLES = Object.freeze({
+    'demo-play-realtime': 'Interactive demo: real-time playback started',
+    'demo-play-series': 'Interactive demo: time-series playback started',
+    'demo-active-30s': 'Interactive demo: playback active 30 seconds',
+    'demo-midi-export': 'Interactive demo: MIDI export requested',
+  });
   const sent = new Set();
   const pendingPixels = new Set();
   const states = new Map();
@@ -106,9 +113,10 @@
   function inquiry(event) {
     // User-initiated clicks only, not scripts invoking click().
     if (!event.isTrusted || (event.type === 'auxclick' && event.button !== 1)) return;
-    const link = event.target instanceof Element && event.target.closest('a[data-analytics-event]');
+    const link = event.target instanceof Element && event.target.closest('a[data-analytics-event],button[data-analytics-event]');
     if (!link) return;
     const id = link.dataset.analyticsEvent;
+    if (id === 'demo-open' && (PAGE[0] !== '/' || event.type !== 'click' || link.getAttribute('aria-expanded') !== 'false')) return;
     if (Object.prototype.hasOwnProperty.call(CLICK_TITLES, id)) count(id, CLICK_TITLES[id], true);
   }
 
@@ -123,6 +131,10 @@
     count('site-visit', 'Website visitor-window', true);
     document.addEventListener('click', inquiry, {capture: true, passive: true});
     document.addEventListener('auxclick', inquiry, {capture: true, passive: true});
+    if (PAGE[0] === '/') document.addEventListener('telh-financial-activity', event => {
+      const id = event.detail;
+      if (document.visibilityState === 'visible' && Object.prototype.hasOwnProperty.call(DEMO_TITLES, id)) count(id, DEMO_TITLES[id], true);
+    }, {passive: true});
     const players = Array.from(document.querySelectorAll('audio[data-analytics-track]'));
     for (const audio of players) {
       for (const type of ['playing', 'timeupdate', 'pause', 'ended', 'seeked', 'error']) {

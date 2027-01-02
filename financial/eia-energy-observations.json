@@ -1,0 +1,236 @@
+{
+  "id": "eia.us.weekly.stocks",
+  "kind": "physical-inventories-not-prices",
+  "provider": "U.S. Energy Information Administration",
+  "releaseDate": "2026-12-30",
+  "nextReleaseDate": "2027-01-06",
+  "credit": "Source: U.S. Energy Information Administration (2026-12-30), Weekly Petroleum Status Report",
+  "unit": "thousand barrels",
+  "series": [
+    "WCESTUS1",
+    "WGTSTUS1"
+  ],
+  "names": [
+    "Crude oil excluding SPR",
+    "Total motor gasoline"
+  ],
+  "observations": [
+    {
+      "periodEnd": "2026-07-17",
+      "asOf": 1784246400000,
+      "values": [
+        411675.0,
+        211294.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-07-24",
+      "asOf": 1784851200000,
+      "values": [
+        404508.0,
+        211301.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-07-31",
+      "asOf": 1785456000000,
+      "values": [
+        406987.0,
+        209658.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-08-07",
+      "asOf": 1786060800000,
+      "values": [
+        424410.0,
+        208690.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-08-14",
+      "asOf": 1786665600000,
+      "values": [
+        428815.0,
+        209378.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-08-21",
+      "asOf": 1787270400000,
+      "values": [
+        428910.0,
+        206842.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-08-28",
+      "asOf": 1787875200000,
+      "values": [
+        424460.0,
+        205669.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-09-04",
+      "asOf": 1788480000000,
+      "values": [
+        424069.0,
+        206938.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-09-11",
+      "asOf": 1789084800000,
+      "values": [
+        423429.0,
+        207732.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-09-18",
+      "asOf": 1789689600000,
+      "values": [
+        426398.0,
+        206046.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-09-25",
+      "asOf": 1790294400000,
+      "values": [
+        427320.0,
+        204362.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-10-02",
+      "asOf": 1790899200000,
+      "values": [
+        424134.0,
+        204744.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-10-09",
+      "asOf": 1791504000000,
+      "values": [
+        415577.0,
+        208262.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-10-16",
+      "asOf": 1792108800000,
+      "values": [
+        412517.0,
+        205310.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-10-23",
+      "asOf": 1792713600000,
+      "values": [
+        410625.0,
+        209180.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-10-30",
+      "asOf": 1793318400000,
+      "values": [
+        409760.0,
+        208958.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-11-06",
+      "asOf": 1793923200000,
+      "values": [
+        414417.0,
+        210757.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-11-13",
+      "asOf": 1794528000000,
+      "values": [
+        417797.0,
+        215949.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-11-20",
+      "asOf": 1795132800000,
+      "values": [
+        418906.0,
+        217682.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-11-27",
+      "asOf": 1795737600000,
+      "values": [
+        422194.0,
+        218820.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-12-04",
+      "asOf": 1796342400000,
+      "values": [
+        424555.0,
+        223235.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-12-11",
+      "asOf": 1796947200000,
+      "values": [
+        422481.0,
+        226344.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-12-18",
+      "asOf": 1797552000000,
+      "values": [
+        423309.0,
+        227221.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    },
+    {
+      "periodEnd": "2026-12-25",
+      "asOf": 1798156800000,
+      "values": [
+        428269.0,
+        226758.0
+      ],
+      "kind": "reported-period-date-not-release-instant"
+    }
+  ],
+  "status": "published-weekly-replay"
+}

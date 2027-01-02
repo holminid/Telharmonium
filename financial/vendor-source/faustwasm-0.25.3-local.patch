@@ -1,0 +1,17 @@
+--- upstream/dist/esm/index.js
++++ faust.js
+@@ -130,7 +130,13 @@
+         name: item.address,
+         defaultValue: item.init || 0,
+         minValue: item.min || 0,
+-        maxValue: item.max || 0
++        maxValue: item.max || 0,
++        // Local financial-player performance profile: note pitch, velocity and
++        // expressive envelopes are audio-rate; static programs and slow mix
++        // controls are control-rate, smoothed in the DSP where appropriate.
++        automationRate: (/\/DX(?:Bank|Reply)\/DX7\//.test(item.address)
++          ? /\/(?:freq|gain)$/.test(item.address)
++          : /(?:Freq|Vel|Swell|Brightness)$/.test(item.address)) ? "a-rate" : "k-rate"
+       };
+     } else if (item.type === "button" || item.type === "checkbox") {
+       return {

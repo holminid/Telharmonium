@@ -95,7 +95,7 @@
       traceAnimations.forEach(animation => animation.cancel());
       traceAnimations = [];
       const direction = traces[key];
-      if (!direction?.trace.animate || window.matchMedia('(prefers-reduced-motion: reduce), (forced-colors: active)').matches) return;
+      if (document.body.dataset.demoOpen === 'true' || !direction?.trace.animate || window.matchMedia('(prefers-reduced-motion: reduce), (forced-colors: active)').matches) return;
       const {trace, path} = direction;
       const timing = {duration: 1200, easing: 'linear'};
       traceAnimations = [trace.animate([

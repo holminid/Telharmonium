@@ -9,7 +9,9 @@
   <link rel="stylesheet" href="assets/css/product-home.css">
   <link rel="stylesheet" href="assets/css/composition-model.css">
   <script src="assets/js/composition-model.js" defer></script>
-  <script src="assets/js/analytics.js?v=privacy2" defer></script>
+  <link rel="stylesheet" href="assets/css/financial-disclosure.css">
+  <script type="module" src="assets/js/financial-disclosure.mjs"></script>
+  <script src="assets/js/analytics.js?v=privacy3" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -31,10 +33,12 @@
       <p class="intro">By selecting musical features ranging from large-scale structural rules to musical atoms like expressions, composers can decide what gives a piece its identity and how it develops.</p>
       <p class="intro">The result is an editable and auditable score for commercial deployment and artistic performance alike.</p>
       <div class="hero-actions">
-        <a class="text-link hero-cta" href="#inquiries" data-analytics-event="inquiry-open">Discuss a project</a>
-        <a class="text-link hero-examples" href="examples.html">Listening examples</a>
+        <a class="text-link hero-cta" href="#inquiries" data-analytics-event="inquiry-open"><span>Discuss a<br class="hero-mobile-break"> project</span></a>
+        <a class="text-link hero-examples" href="examples.html"><span>Audio<br class="hero-mobile-break"> examples</span></a>
+        <button type="button" class="hero-demo-toggle" id="financialDemoToggle" data-analytics-event="demo-open" aria-controls="financialDemoSlot" aria-expanded="false"><span>Interactive<br class="hero-mobile-break"> demo</span></button>
       </div>
     </section>
+    <section class="hero-demo-slot" id="financialDemoSlot" aria-label="Interactive demo" hidden></section>
 
     <section class="wrap product diagram-section" aria-labelledby="work-title">
       <h2 id="work-title">How Telharmonium Composer works</h2>
