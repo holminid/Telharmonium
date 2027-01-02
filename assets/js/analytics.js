@@ -14,7 +14,7 @@
   const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
   if (!/^https:\/\/[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.goatcounter\.com\/count$/.test(ENDPOINT) || !PAGE ||
       location.protocol !== 'https:' || !HOSTS.has(location.hostname) ||
-      window.self !== window.top || navigator.webdriver || !window.fetch ||
+      window.self !== window.top || navigator.webdriver || typeof window.Image !== 'function' ||
       navigator.globalPrivacyControl === true || navigator.doNotTrack === '1' ||
       window.doNotTrack === '1' || new URLSearchParams(location.search).get('analytics') === 'off') return;
 
@@ -24,6 +24,7 @@
     'contact-email': 'Contact email',
   };
   const sent = new Set();
+  const pendingPixels = new Set();
   const states = new Map();
   const FIRST_PLAY_SECONDS = 0.25;
 
@@ -49,15 +50,22 @@
     const params = new URLSearchParams({p: path, t: title, rnd: Math.random().toString(36).slice(2, 10)});
     if (event) params.set('e', 'true');
     if (externalReferrer) params.set('r', externalReferrer);
-    // Explicit no-referrer prevents the automatic HTTP Referer from bypassing
-    // sanitization; omit credentials prevents sending provider cookies.
+    // GoatCounter's documented tracking pixel avoids incompatible fetch
+    // transports. Anonymous CORS omits cross-origin credentials; explicit
+    // no-referrer keeps the automatic HTTP Referer from bypassing sanitization.
+    // Retain the unattached image until completion, without a fallback or retry
+    // if the visitor's browser chooses to block it.
+    let pixel;
     try {
-      window.fetch(`${ENDPOINT}?${params}`, {
-        method: 'GET', mode: 'no-cors', credentials: 'omit',
-        referrerPolicy: 'no-referrer', cache: 'no-store',
-        keepalive: true, redirect: 'error',
-      }).catch(() => {});
-    } catch (_) { /* Optional metrics must not affect the site. */ }
+      pixel = new window.Image();
+      pixel.crossOrigin = 'anonymous';
+      pixel.referrerPolicy = 'no-referrer';
+      const finished = () => pendingPixels.delete(pixel);
+      pixel.onload = finished;
+      pixel.onerror = finished;
+      pendingPixels.add(pixel);
+      pixel.src = `${ENDPOINT}?${params}`;
+    } catch (_) { if (pixel) pendingPixels.delete(pixel); }
   }
 
   // HTMLMediaElement.played is the browser's set of actually played time
